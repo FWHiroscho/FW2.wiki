@@ -2,37 +2,97 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
 
 **Upgrades can fail!**
 
-Quick Access
-'''
 * [Weapon Upgrades](#weapon-upgrades)
 * [Armor Upgrades](#armor-upgrades)
 * [Glove Upgrades](#glove-upgrades)
 * [Shoe Upgrades](#shoe-upgrades)
 * [Ring Upgrades](#ring-upgrades)
 * [Element Upgrades](#element-upgrades)
-'''
 
 ### Weapon Upgrades
-| Item | Material | Result |
-| --- | --- | --- |
-| Sword | Stone | Sharpened Sword |
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Material</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Sword</td>
+            <td>Stone</td>
+            <td>Sharpened Sword</td>
+        </tr>
+        <tr>
+            <td rowspan=3>Sharpened Sword</td>
+            <td>(Str)smt</td>
+            <td>Scythe</td>
+        </tr>
+        <tr>
+            <td>(Agi)smt</td>
+            <td>smt</td>
+        </tr>
+        <tr>
+            <td>(Int)Murloc Wand?</td>
+            <td>smt</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Armor Upgrades
-| Item | Material | Result |
-| --- | --- | --- |
-| Armor | Bristle | Bristleback |
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Material</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Armor</td>
+            <td>Bristle</td>
+            <td>Bristleback</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Glove Upgrades
-| Item | Material | Result |
-| --- | --- | --- |
-| Glove | Stone | Hardened Glove |
-| Hardened Glove | Bristle | ... |
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Material</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Glove</td>
+            <td>Stone</td>
+            <td>Hardened Gloves</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Shoe Upgrades
-| Item | Material | Result |
-| --- | --- | --- |
-| Shoe | Stone | Hardened Shoe |
-| Hardened Shoe | Bristle | ... |
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Material</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Shoe</td>
+            <td>Stone</td>
+            <td>Hardened Shoe</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Ring Upgrades
 Early ring upgrades only require gold.
