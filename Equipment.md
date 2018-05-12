@@ -2,6 +2,16 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
 
 **Upgrades can fail!**
 
+Quick Access
+'''
+* [Weapon Upgrades](#weapon-upgrades)
+* [Armor Upgrades](#armor-upgrades)
+* [Glove Upgrades](#glove-upgrades)
+* [Shoe Upgrades](#shoe-upgrades)
+* [Ring Upgrades](#ring-upgrades)
+* [Element Upgrades](#element-upgrades)
+'''
+
 ### Weapon Upgrades
 | Item | Material | Result |
 | --- | --- | --- |
@@ -31,7 +41,7 @@ Early ring upgrades only require gold.
 | --- | --- | --- | --- |
 | Ring | 20.000 | Real ring | Mule |
 
-###Element Upgrades
+### Element Upgrades
 Element upgrades require Favor, you can buy this from XXX for 10 Wood and 50.000 Gold.
 
 | Item | Material | Result |
