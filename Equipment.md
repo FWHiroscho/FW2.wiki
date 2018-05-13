@@ -55,6 +55,19 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Bristle</td>
             <td>Bristleback</td>
         </tr>
+        <tr>
+            <td rowspan=3>Bristleback</td>
+            <td>(Str) Silk Scales</td>
+            <td>Makrura Skins?</td>
+        </tr>
+        <tr>
+            <td>(Agi) </td>
+            <td>?</td>
+        </tr>
+        <tr>
+            <td>(Int) </td>
+            <td></td>
+        </tr>
     </tbody>
 </table>
 
@@ -101,7 +114,12 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
         <tr>
             <td>Murloc Glove</td>
             <td>Broken Sword</td>
-            <td></td>
+            <td>Juuro Glove</td>
+        </tr>
+        <tr>
+            <td>Juuro Glove</td>
+            <td>Silk Scaled</td>
+            <td>Troll Warlord Glove</td>
         </tr>
     </tbody>
 </table>
@@ -150,6 +168,11 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Murloc Shoes</td>
             <td>Broken Sword</td>
             <td>Juuro Shoes</td>
+        </tr>
+        <tr>
+            <td>Juuro Shoes</td>
+            <td>Silk Scales</td>
+            <td>Makrura Shoes</td>
         </tr>
     </tbody>
 </table>
