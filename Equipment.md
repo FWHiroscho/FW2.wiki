@@ -26,16 +26,16 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
         </tr>
         <tr>
             <td rowspan=3>Sharpen Sword</td>
-            <td>(Str)smt</td>
-            <td>Scythe</td>
+            <td>(Str) Dark Seal</td>
+            <td>Scythe?</td>
         </tr>
         <tr>
-            <td>(Agi)smt</td>
-            <td>smt</td>
+            <td>(Agi) Broken Sword</td>
+            <td>Blade?</td>
         </tr>
         <tr>
-            <td>(Int)Murloc Wand?</td>
-            <td>smt</td>
+            <td>(Int) Murloc Broken Wand</td>
+            <td>Murgul Staff</td>
         </tr>
     </tbody>
 </table>
@@ -93,6 +93,16 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Dark Seal</td>
             <td>Gream Reaper Glove</td>
         </tr>
+        <tr>
+            <td>Gream Reaper Glove</td>
+            <td>Murloc Broken Wand</td>
+            <td>Murloc Glove</td>
+        </tr>
+        <tr>
+            <td>Murloc Glove</td>
+            <td>Broken Sword</td>
+            <td></td>
+        </tr>
     </tbody>
 </table>
 
@@ -130,6 +140,16 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Ex Hero Shoes</td>
             <td>Dark Seal</td>
             <td>Grim Shoes</td>
+        </tr>
+        <tr>
+            <td>Grim Shoes</td>
+            <td>Murloc Broken Wand</td>
+            <td>Murloc Shoes</td>
+        </tr>
+        <tr>
+            <td>Murloc Shoes</td>
+            <td>Broken Sword</td>
+            <td>Juuro Shoes</td>
         </tr>
     </tbody>
 </table>
