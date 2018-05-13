@@ -22,10 +22,10 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
         <tr>
             <td>Sword</td>
             <td>Stone</td>
-            <td>Sharpened Sword</td>
+            <td>Sharpen Sword</td>
         </tr>
         <tr>
-            <td rowspan=3>Sharpened Sword</td>
+            <td rowspan=3>Sharpen Sword</td>
             <td>(Str)smt</td>
             <td>Scythe</td>
         </tr>
@@ -71,7 +71,17 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
         <tr>
             <td>Glove</td>
             <td>Stone</td>
-            <td>Hardened Gloves</td>
+            <td>Hardened Glove</td>
+        </tr>
+        <tr>
+            <td>Hardened Glove</td>
+            <td>Bristle</td>
+            <td>Bristle Glove</td>
+        </tr>
+        <tr>
+            <td>Bristle Glove</td>
+            <td>Undefinied Item</td>
+            <td>Undefinied Glove</td>
         </tr>
     </tbody>
 </table>
@@ -87,9 +97,19 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
     </thead>
     <tbody>
         <tr>
-            <td>Shoe</td>
+            <td>Basic Shoes</td>
             <td>Stone</td>
-            <td>Hardened Shoe</td>
+            <td>Hardened Shoes</td>
+        </tr>
+        <tr>
+            <td>Hardened Shoes</td>
+            <td>Bristle</td>
+            <td>Bristle Shoes</td>
+        </tr>
+        <tr>
+            <td>Bristle Shoes</td>
+            <td>Undefinied Item</td>
+            <td>Undefinied Shoes</td>
         </tr>
     </tbody>
 </table>
@@ -99,7 +119,14 @@ Early ring upgrades only require gold.
 
 | Item | Cost | Result | NPC |
 | --- | --- | --- | --- |
-| Ring | 20.000 | Real ring | Mule |
+| Ring | 20.000 | Half Ring | Ring Shop |
+| Half Ring | 50.000 | Vongola Ring | Ring Shop |
+| Vongola Ring | 70.000 | Real Ring | Ring Shop |
+| Real Ring | 100.000 | Vongola Gear Ring | Ring Shop |
+| Vongola Gear Ring | 1.000.000 | Vongola Gear Version X Ring | Version X Ring Shop |
+
+Vongola Gear Version X Ring + The Villain + Raids Corps Badge = Arcobaleno Ring
+
 
 ### Element Upgrades
 Element upgrades require Favor, you can buy this from XXX for 10 Wood and 50.000 Gold.
