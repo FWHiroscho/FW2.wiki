@@ -83,6 +83,16 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Undefinied Item</td>
             <td>Undefinied Glove</td>
         </tr>
+        <tr>
+            <td>Undefinied Glove</td>
+            <td>Ex Item</td>
+            <td>Ex Hero Glove</td>
+        </tr>
+        <tr>
+            <td>Ex Hero Glove</td>
+            <td>Dark Seal</td>
+            <td>Gream Reaper Glove</td>
+        </tr>
     </tbody>
 </table>
 
@@ -111,12 +121,20 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Undefinied Item</td>
             <td>Undefinied Shoes</td>
         </tr>
+        <tr>
+            <td>Undefinied Shoes</td>
+            <td>Ex Item</td>
+            <td>Ex Hero Shoes</td>
+        </tr>
+        <tr>
+            <td>Ex Hero Shoes</td>
+            <td>Dark Seal</td>
+            <td>Grim Shoes</td>
+        </tr>
     </tbody>
 </table>
 
 ### Ring Upgrades
-Early ring upgrades only require gold.
-
 | Item | Cost | Result | NPC |
 | --- | --- | --- | --- |
 | Ring | 20.000 | Half Ring | Ring Shop |
