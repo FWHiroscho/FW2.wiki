@@ -61,12 +61,12 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Makrura Skins?</td>
         </tr>
         <tr>
-            <td>(Agi) </td>
-            <td>?</td>
+            <td>(Agi) Poisonous Iron</td>
+            <td>Artifact Leather Armor?</td>
         </tr>
         <tr>
-            <td>(Int) </td>
-            <td></td>
+            <td>(Int) Poisonus Scale</td>
+            <td>Artifact Robe</td>
         </tr>
     </tbody>
 </table>
@@ -121,6 +121,11 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Silk Scaled</td>
             <td>Troll Warlord Glove</td>
         </tr>
+        <tr>
+            <td>Troll Warlord Glove</td>
+            <td>Poisonous Iron</td>
+            <td></td>
+        </tr>
     </tbody>
 </table>
 
@@ -173,6 +178,11 @@ Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Bl
             <td>Juuro Shoes</td>
             <td>Silk Scales</td>
             <td>Makrura Shoes</td>
+        </tr>
+        <tr>
+            <td>Makrura Shoes</td>
+            <td>Poisonus Scale</td>
+            <td>Death Lord Shoes</td>
         </tr>
     </tbody>
 </table>
