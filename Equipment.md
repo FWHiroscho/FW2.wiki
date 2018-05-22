@@ -1,4 +1,4 @@
-Every upgrade unless explicitly mentioned needs a Forge! 
+Every upgrade unless explicitly mentioned needs a **Forge**! 
 You can buy those at Blacksmiths or Fishermen.
 
 <p align="center"><b>Upgrades can fail!</b></p>
