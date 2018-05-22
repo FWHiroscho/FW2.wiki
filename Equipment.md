@@ -1,6 +1,7 @@
-Every upgrade unless explicitly mentioned needs a Forge! You can buy those at Blacksmiths or Fishermen.
+Every upgrade unless explicitly mentioned needs a Forge! 
+You can buy those at Blacksmiths or Fishermen.
 
-**Upgrades can fail!**
+<p align="center"><b>Upgrades can fail!</b></p>
 
 * [Weapon Upgrades](#weapon-upgrades)
 * [Armor Upgrades](#armor-upgrades)
